@@ -1,0 +1,2829 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Title  -->
+    <title>Shop | Velora</title>
+
+    <!-- Favicon  -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+
+    <!-- Bootstrap CSS  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+
+<body>
+
+    <header>
+        <!-- Navbar  -->
+        <nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+            <div class="container-fluid px-lg-5">
+
+                <!-- Logo  -->
+                <a class="navbar-brand logo" href="index.html">
+                    <img src="images/Velora-logo.png" alt="">
+                </a>
+
+                <!-- Mobile Toggle Button  -->
+                <button class=" navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu" aria-controls="navbarSupportedContent" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <i class="bi bi-list"></i>
+                </button>
+
+                <!-- Navbar Menu  -->
+                <div class="collapse navbar-collapse" id="navbarMenu">
+
+                    <button class="menu-close d-lg-none" id="closeMenu">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+
+
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link " href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="shop.html">Shop</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+
+                    <div class="nav-icons">
+                        <!-- Search Box -->
+
+                        <div class="search-box">
+                            <button class="search-toggle" id="searchBtn">
+                                <i class="bi bi-search"></i>
+                            </button>
+                            <div class="search-wrapper" id="searchWrapper">
+                                <input type="text" name="" id="searchInput" placeholder="Search Products">
+
+                                <button class="search-close" id="closeSearch">
+                                    <i class="bi bi-x-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Wishlist  -->
+                        <a href="wishlist.html">
+                            <i class="bi bi-heart"></i>
+                        </a>
+
+                        <!-- Cart -->
+                        <a href="cart.html">
+                            <i class="bi bi-bag"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- Shop Hero Section  -->
+        <section class="shop-hero">
+            <div class="shop-hero-overlay"></div>
+            <div class="container">
+                <div class="shop-hero-content">
+                    <span class="hero-tag">
+                        NEW COLLECTION
+                    </span>
+                    <h1>shop Collection</h1>
+                    <p>Discover timeless fashion pieces crafted with elegance,
+                        confidence and modern luxury.</p>
+                    <a href="#products" class="theme-btn">
+                        Explore Collection
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- BreadsCrumb  -->
+        <section class="breadcrumb-section">
+            <div class="container">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="shop.html">Shop</a>
+            </div>
+        </section>
+
+
+        <!-- Categories Filter  -->
+        <div class="category-filter">
+            <div class="container">
+                <div class="filter-top">
+                    <div class="filter-buttons">
+                        <button class="active filter-btn" data-category="all">
+                            All
+                        </button>
+                        <button class="filter-btn" data-category="dress">
+                            Dresses
+                        </button>
+                        <button class="filter-btn" data-category="top">
+                            Top
+                        </button>
+                        <button class="filter-btn" data-category="jacket">
+                            Jackets
+                        </button>
+                        <button class="filter-btn" data-category="accessories">
+                            Accessories
+                        </button>
+                    </div>
+                    <div class="filter-right">
+                        <div class="search-products">
+                            <i class="bi bi-search"></i>
+                            <input type="text" id="searchInput" placeholder="Search products">
+                        </div>
+                        <select name="" id="" class="sort-select">
+                            <option value="">Default Sorting</option>
+                            <option value="">Price :Low to High </option>
+                            <option value="">Price :High to low </option>
+                            <option value="">Newest </option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Products Section  -->
+        <section class="products-section" id="products">
+            <div class="container">
+                <div class="row g-4">
+
+                    <!-- Product 1  -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-category="dress" data-id="1" data-name="Satin Maxi Dress"
+                            data-price="89">
+
+                            <div class="product-img">
+                                <img src="images/products/product-1.png" alt="">
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">
+                                    Dress
+                                </span>
+                                <h5 class="product-title">Satin Maxi Dress</h5>
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                                <div class="product-bottom">
+                                    <h4>$89</h4>
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2  -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="2" data-category="top" data-name="Silk Wrap Top"
+                            data-price="64">
+
+                            <div class="product-img">
+                                <img src="images/products/product-2.png" alt="">
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">
+                                    Top
+                                </span>
+
+                                <h5 class="product-title">
+                                    Silk Wrap Top
+                                </h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                                <div class="product-bottom">
+                                    <h4>$64</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3  -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="3" data-category="accessories" data-name="Leather Handbag"
+                            data-price="120">
+
+                            <div class="product-img">
+                                <img src="images/products/product-3.png" alt="">
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+                            <div class="product-info">
+
+                                <span class="product-category">
+                                    Accessories
+                                </span>
+                                <h5 class="product-title">
+                                    Leather Handbag
+                                </h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$120</h4>
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4  -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-category="jacket" data-id="4" data-name="Oversized Blazer"
+                            data-price="120">
+
+                            <div class="product-img">
+                                <img src="images/products/product-4.png" alt="Oversized Blazer">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Jacket</span>
+
+                                <h5 class="product-title">Oversized Blazer</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$120</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-category="dress" data-id="5" data-name="Floral Midi Dress"
+                            data-price="76">
+
+                            <div class="product-img">
+                                <img src="images/products/product-5.png" alt="Floral Midi Dress">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Dress</span>
+
+                                <h5 class="product-title">Floral Midi Dress</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$76</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 6  -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-category="accessories" data-id="6" data-name="Mini Crossbody Bag"
+                            data-price="64">
+
+                            <div class="product-img">
+                                <img src="images/products/product-6.png" alt="Mini Crossbody Bag">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+
+                                <h5 class="product-title">Mini Crossbody Bag</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$64</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Product 7  -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-category="jacket" data-id="7" data-name="Longline Coat"
+                            data-price="135">
+
+                            <div class="product-img">
+                                <img src="images/products/product-7.png" alt="Longline Coat">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Jacket</span>
+
+                                <h5 class="product-title">Longline Coat</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$135</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 8  -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-category="top" data-id="8" data-name="Linen Shirt"
+                            data-price="58">
+                            <div class="product-img">
+                                <img src="images/products/product-8.png" alt="Linen Shirt">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Top</span>
+                                <h5 class="product-title">Linen Shirt</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$58</h4>
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Product 9 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-category="accessories" data-id="9"
+                            data-name="Pearl Chain Handbag" data-price="82">
+                            <div class="product-img">
+                                <img src="images/products/product-9.png" alt="">
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+                                <h5 class="product-title">Pearl Chain Handbag</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$82</h4>
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Product 10 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-category="top" data-id="10" data-name="Ribbed Knit Top"
+                            data-price="44">
+
+                            <div class="product-img">
+                                <img src="images/products/product-10.png" alt="">
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Top</span>
+                                <h5 class="product-title">Ribbed Knit Top</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$44</h4>
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 11 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-category="dress" data-name="Pleated Midi Dress" data-id="11"
+                            data-price="91">
+
+                            <div class="product-img">
+                                <img src="images/products/product-11.png" alt="">
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Dress</span>
+                                <h5 class="product-title">Pleated Midi Dress</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$91</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 12  -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-category="jackets" data-id="12" data-name="Classic Trench Coat"
+                            data-price="132">
+
+                            <div class="product-img">
+                                <img src="images/products/product-12.png" alt="">
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Jacket</span>
+                                <h5 class="product-title">Classic Trench Coat</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$132</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 13 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-category="accessories" data-id="13" data-name="Luxury Tote Bag"
+                            data-price="98">
+
+                            <div class="product-img">
+                                <img src="images/products/product-13.png" alt="">
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+                                <h5 class="product-title">Luxury Tote Bag</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$98</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 14 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-category="top" data-id="14" data-name="Elegant Satin Blouse"
+                            data-price="58">
+
+                            <div class="product-img">
+                                <img src="images/products/product-14.png" alt="">
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Top</span>
+                                <h5 class="product-title">Elegant Satin Blouse</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$58</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 15 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-category="dress" data-id="15" data-name="Floral Summer Dress"
+                            data-price="76">
+
+                            <div class="product-img">
+                                <img src="images/products/product-15.png" alt="">
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Dress</span>
+                                <h5 class="product-title">Floral Summer Dress</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$76</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 16 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-category="accessories" data-id="16"
+                            data-name="Minimal Crossbody Bag" data-price="69">
+
+                            <div class="product-img">
+                                <img src="images/products/product-16.png" alt="">
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+                                <h5 class="product-title">Minimal Crossbody Bag</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$69</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 17  -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="17" data-category="accessory"
+                            data-name="Minimal Pearl Earrings" data-price="39">
+
+                            <div class="product-img">
+                                <img src="images/products/product-17.png" alt="Minimal Pearl Earrings">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">
+                                    Accessory
+                                </span>
+
+                                <h5 class="product-title">
+                                    Minimal Pearl Earrings
+                                </h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$39</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 18  -->
+                    <!-- Product 18 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="18" data-category="top" data-name="Cotton Puff Sleeve Blouse"
+                            data-price="62">
+
+                            <div class="product-img">
+                                <img src="images/products/product-18.png" alt="Cotton Puff Sleeve Blouse">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Top</span>
+
+                                <h5 class="product-title">
+                                    Cotton Puff Sleeve Blouse
+                                </h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$62</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 19 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="19" data-category="dress" data-name="Velvet Evening Gown"
+                            data-price="148">
+
+                            <div class="product-img">
+                                <img src="images/products/product-19.png" alt="Velvet Evening Gown">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Dress</span>
+
+                                <h5 class="product-title">
+                                    Velvet Evening Gown
+                                </h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$148</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 20 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="20" data-category="accessories"
+                            data-name="Gold Chain Shoulder Bag" data-price="115">
+
+                            <div class="product-img">
+                                <img src="images/products/product-20.png" alt="Gold Chain Shoulder Bag">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+
+                                <h5 class="product-title">
+                                    Gold Chain Shoulder Bag
+                                </h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$115</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 21 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="21" data-category="jacket" data-name="Cropped Tweed Jacket"
+                            data-price="126">
+
+                            <div class="product-img">
+                                <img src="images/products/product-21.png" alt="Cropped Tweed Jacket">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Jacket</span>
+
+                                <h5 class="product-title">
+                                    Cropped Tweed Jacket
+                                </h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$126</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 22 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="22" data-category="top" data-name="Lace Sleeve Blouse"
+                            data-price="62">
+
+                            <div class="product-img">
+                                <img src="images/products/product-22.png" alt="Lace Sleeve Blouse">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Top</span>
+
+                                <h5 class="product-title">Lace Sleeve Blouse</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$62</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 23 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="23" data-category="dress" data-name="Velvet Evening Dress"
+                            data-price="118">
+
+                            <div class="product-img">
+                                <img src="images/products/product-23.png" alt="Velvet Evening Dress">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Dress</span>
+
+                                <h5 class="product-title">Velvet Evening Dress</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$118</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 24 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="24" data-category="accessories"
+                            data-name="Gold Hoop Earrings" data-price="34">
+
+                            <div class="product-img">
+                                <img src="images/products/product-24.png" alt="Gold Hoop Earrings">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+
+                                <h5 class="product-title">Gold Hoop Earrings</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$34</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 25 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="25" data-category="jacket" data-name="Cropped Leather Jacket"
+                            data-price="149">
+
+                            <div class="product-img">
+                                <img src="images/products/product-25.png" alt="Cropped Leather Jacket">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Jacket</span>
+
+                                <h5 class="product-title">Cropped Leather Jacket</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$149</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 26 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="26" data-category="top" data-name="Cotton Oversized Shirt"
+                            data-price="56">
+
+                            <div class="product-img">
+                                <img src="images/products/product-26.png" alt="Cotton Oversized Shirt">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Top</span>
+
+                                <h5 class="product-title">Cotton Oversized Shirt</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$56</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 27 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="27" data-category="accessories"
+                            data-name="Luxury Shoulder Bag" data-price="109">
+
+                            <div class="product-img">
+                                <img src="images/products/product-27.png" alt="Luxury Shoulder Bag">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+
+                                <h5 class="product-title">Luxury Shoulder Bag</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$109</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 28 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="28" data-category="dress" data-name="One Shoulder Gown"
+                            data-price="139">
+
+                            <div class="product-img">
+                                <img src="images/products/product-28.png" alt="One Shoulder Gown">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Dress</span>
+
+                                <h5 class="product-title">One Shoulder Gown</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$139</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 29 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="29" data-category="jacket" data-name="Double Breasted Blazer"
+                            data-price="126">
+
+                            <div class="product-img">
+                                <img src="images/products/product-29.png" alt="Double Breasted Blazer">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Jacket</span>
+
+                                <h5 class="product-title">Double Breasted Blazer</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$126</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 30 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="30" data-category="accessories"
+                            data-name="Luxury Wrist Watch" data-price="149">
+
+                            <div class="product-img">
+                                <img src="images/products/product-30.png" alt="Luxury Wrist Watch">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+
+                                <h5 class="product-title">Luxury Wrist Watch</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$149</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 31 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="31" data-category="accessories"
+                            data-name="Quilted Shoulder Bag" data-price="96">
+
+                            <div class="product-img">
+                                <img src="images/products/product-31.png" alt="Quilted Shoulder Bag">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+                                <h5 class="product-title">Quilted Shoulder Bag</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$96</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 32 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="32" data-category="dress" data-name="Velvet Evening Dress"
+                            data-price="118">
+
+                            <div class="product-img">
+                                <img src="images/products/product-32.png" alt="Velvet Evening Dress">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Dress</span>
+                                <h5 class="product-title">Velvet Evening Dress</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$118</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 33 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="33" data-category="top" data-name="Luxury Silk Cami"
+                            data-price="52">
+
+                            <div class="product-img">
+                                <img src="images/products/product-33.png" alt="Luxury Silk Cami">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Top</span>
+                                <h5 class="product-title">Luxury Silk Cami</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$52</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 34 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="34" data-category="accessories"
+                            data-name="Golden Chain Purse" data-price="84">
+
+                            <div class="product-img">
+                                <img src="images/products/product-34.png" alt="Golden Chain Purse">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+                                <h5 class="product-title">Golden Chain Purse</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$84</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 35 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="35" data-category="dress" data-name="Luxury Slip Dress"
+                            data-price="93">
+
+                            <div class="product-img">
+                                <img src="images/products/product-35.png" alt="Luxury Slip Dress">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Dress</span>
+                                <h5 class="product-title">Luxury Slip Dress</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$93</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 36 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="36" data-category="accessories"
+                            data-name="Classic Leather Belt" data-price="42">
+
+                            <div class="product-img">
+                                <img src="images/products/product-36.png" alt="Classic Leather Belt">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+                                <h5 class="product-title">Classic Leather Belt</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$42</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 37 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="37" data-category="jacket" data-name="Structured Blazer"
+                            data-price="128">
+
+                            <div class="product-img">
+                                <img src="images/products/product-37.png" alt="Structured Blazer">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Jacket</span>
+                                <h5 class="product-title">Structured Blazer</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$128</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 38 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="38" data-category="accessories" data-name="Luxury Sunglasses"
+                            data-price="74">
+
+                            <div class="product-img">
+                                <img src="images/products/product-38.png" alt="Luxury Sunglasses">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+                                <h5 class="product-title">Luxury Sunglasses</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$74</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 39 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="39" data-category="top" data-name="Cotton Puff Sleeve Top"
+                            data-price="48">
+
+                            <div class="product-img">
+                                <img src="images/products/product-39.png" alt="Cotton Puff Sleeve Top">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Top</span>
+                                <h5 class="product-title">Cotton Puff Sleeve Top</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$48</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 40 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="40" data-category="accessories"
+                            data-name="Premium Bucket Bag" data-price="102">
+
+                            <div class="product-img">
+                                <img src="images/products/product-40.png" alt="Premium Bucket Bag">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+                                <h5 class="product-title">Premium Bucket Bag</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$102</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 41 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="41" data-category="accessories"
+                            data-name="Sculpted Crescent Bag" data-price="112">
+
+                            <div class="product-img">
+                                <img src="images/products/product-41.png" alt="Sculpted Crescent Bag">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+
+                                <h5 class="product-title">Sculpted Crescent Bag</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$112</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 42 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="42" data-category="top" data-name="Draped Neck Blouse"
+                            data-price="61">
+
+                            <div class="product-img">
+                                <img src="images/products/product-42.png" alt="Draped Neck Blouse">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Top</span>
+
+                                <h5 class="product-title">Draped Neck Blouse</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$61</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 43 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="43" data-category="dress"
+                            data-name="Asymmetric One Shoulder Dress" data-price="137">
+
+                            <div class="product-img">
+                                <img src="images/products/product-43.png" alt="Asymmetric One Shoulder Dress">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Dress</span>
+
+                                <h5 class="product-title">Asymmetric One Shoulder Dress</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$137</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 44 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="44" data-category="accessories"
+                            data-name="Braided Leather Satchel" data-price="128">
+
+                            <div class="product-img">
+                                <img src="images/products/product-44.png" alt="Braided Leather Satchel">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+
+                                <h5 class="product-title">Braided Leather Satchel</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$128</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 45 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="45" data-category="jacket" data-name="Tailored Cape Blazer"
+                            data-price="171">
+
+                            <div class="product-img">
+                                <img src="images/products/product-45.png" alt="Tailored Cape Blazer">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Jacket</span>
+
+                                <h5 class="product-title">Tailored Cape Blazer</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$171</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 46 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="46" data-category="accessories"
+                            data-name="Signature Vanity Case" data-price="97">
+
+                            <div class="product-img">
+                                <img src="images/products/product-46.png" alt="Signature Vanity Case">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+
+                                <h5 class="product-title">Signature Vanity Case</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$97</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 47 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="47" data-category="top" data-name="Bishop Sleeve Shirt"
+                            data-price="67">
+
+                            <div class="product-img">
+                                <img src="images/products/product-47.png" alt="Bishop Sleeve Shirt">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Top</span>
+
+                                <h5 class="product-title">Bishop Sleeve Shirt</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$67</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 48 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="48" data-category="accessories" data-name="Nova Bucket Bag"
+                            data-price="109">
+
+                            <div class="product-img">
+                                <img src="images/products/product-48.png" alt="Nova Bucket Bag">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+                                <h5 class="product-title">Nova Bucket Bag</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$109</h4>
+                                    <button class="cart-btn"><i class="bi bi-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 49 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="49" data-category="dress" data-name="Moonlight Slip Dress"
+                            data-price="126">
+
+                            <div class="product-img">
+                                <img src="images/products/product-49.png" alt="Moonlight Slip Dress">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Dress</span>
+                                <h5 class="product-title">Moonlight Slip Dress</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$126</h4>
+                                    <button class="cart-btn"><i class="bi bi-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 50 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="50" data-category="top" data-name="Contour Knit Blouse"
+                            data-price="59">
+
+                            <div class="product-img">
+                                <img src="images/products/product-50.png" alt="Contour Knit Blouse">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Top</span>
+                                <h5 class="product-title">Contour Knit Blouse</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$59</h4>
+                                    <button class="cart-btn"><i class="bi bi-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 51 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="51" data-category="accessories"
+                            data-name="Crystal Frame Sunglasses" data-price="73">
+
+                            <div class="product-img">
+                                <img src="images/products/product-51.png" alt="Crystal Frame Sunglasses">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+                                <h5 class="product-title">Crystal Frame Sunglasses</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$73</h4>
+                                    <button class="cart-btn"><i class="bi bi-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 52 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="52" data-category="jacket" data-name="Milano Cropped Blazer"
+                            data-price="148">
+
+                            <div class="product-img">
+                                <img src="images/products/product-52.png" alt="Milano Cropped Blazer">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Jacket</span>
+                                <h5 class="product-title">Milano Cropped Blazer</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$148</h4>
+                                    <button class="cart-btn"><i class="bi bi-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 53 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="53" data-category="accessories"
+                            data-name="Velour Makeup Pouch" data-price="46">
+
+                            <div class="product-img">
+                                <img src="images/products/product-53.png" alt="Velour Makeup Pouch">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+                                <h5 class="product-title">Velour Makeup Pouch</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$46</h4>
+                                    <button class="cart-btn"><i class="bi bi-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 54 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="54" data-category="top" data-name="Twist Front Satin Shirt"
+                            data-price="68">
+
+                            <div class="product-img">
+                                <img src="images/products/product-54.png" alt="Twist Front Satin Shirt">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Top</span>
+                                <h5 class="product-title">Twist Front Satin Shirt</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$68</h4>
+                                    <button class="cart-btn"><i class="bi bi-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 55 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="55" data-category="accessories"
+                            data-name="Aura Shoulder Satchel" data-price="116">
+
+                            <div class="product-img">
+                                <img src="images/products/product-55.png" alt="Aura Shoulder Satchel">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+                                <h5 class="product-title">Aura Shoulder Satchel</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$116</h4>
+                                    <button class="cart-btn"><i class="bi bi-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 56 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="56" data-category="dress" data-name="Cascade Tier Dress"
+                            data-price="134">
+
+                            <div class="product-img">
+                                <img src="images/products/product-56.png" alt="Cascade Tier Dress">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Dress</span>
+                                <h5 class="product-title">Cascade Tier Dress</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$134</h4>
+                                    <button class="cart-btn"><i class="bi bi-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 57 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="57" data-category="accessories"
+                            data-name="Monarch Wallet Clutch" data-price="84">
+
+                            <div class="product-img">
+                                <img src="images/products/product-57.png" alt="Monarch Wallet Clutch">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+                                <h5 class="product-title">Monarch Wallet Clutch</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$84</h4>
+                                    <button class="cart-btn"><i class="bi bi-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 58 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="58" data-category="top" data-name="Chiffon Tie-Neck Blouse"
+                            data-price="72">
+
+                            <div class="product-img">
+                                <img src="images/products/product-58.png" alt="Chiffon Tie-Neck Blouse">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Top</span>
+
+                                <h5 class="product-title">Chiffon Tie-Neck Blouse</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$72</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 59 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="59" data-category="accessories"
+                            data-name="Luxe Quilted Backpack" data-price="129">
+
+                            <div class="product-img">
+                                <img src="images/products/product-59.png" alt="Luxe Quilted Backpack">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+
+                                <h5 class="product-title">Luxe Quilted Backpack</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$129</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 60 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="60" data-category="dress"
+                            data-name="Lace Sleeve Evening Dress" data-price="149">
+
+                            <div class="product-img">
+                                <img src="images/products/product-60.png" alt="Lace Sleeve Evening Dress">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Dress</span>
+
+                                <h5 class="product-title">Lace Sleeve Evening Dress</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$149</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 61 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="61" data-category="accessories"
+                            data-name="Gold Buckle Leather Belt" data-price="48">
+
+                            <div class="product-img">
+                                <img src="images/products/product-61.png" alt="Gold Buckle Leather Belt">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+
+                                <h5 class="product-title">Gold Buckle Leather Belt</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$48</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 62 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="62" data-category="top" data-name="Soft Cashmere Sweater"
+                            data-price="96">
+
+                            <div class="product-img">
+                                <img src="images/products/product-62.png" alt="Soft Cashmere Sweater">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Top</span>
+
+                                <h5 class="product-title">Soft Cashmere Sweater</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$96</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 63 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="63" data-category="accessories"
+                            data-name="Diamond Link Bracelet" data-price="79">
+
+                            <div class="product-img">
+                                <img src="images/products/product-63.png" alt="Diamond Link Bracelet">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Accessories</span>
+
+                                <h5 class="product-title">Diamond Link Bracelet</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$79</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 64 -->
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card" data-id="64" data-category="jacket" data-name="Signature Wool Cape"
+                            data-price="165">
+
+                            <div class="product-img">
+                                <img src="images/products/product-64.png" alt="Signature Wool Cape">
+
+                                <button class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-info">
+                                <span class="product-category">Jacket</span>
+
+                                <h5 class="product-title">Signature Wool Cape</h5>
+
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <div class="product-bottom">
+                                    <h4>$165</h4>
+
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Pagination   -->
+
+        <section class="pagination-section">
+            <div class="container">
+                <nav>
+                    <ul class="pagination justify-content-center" id="pagination">
+                    </ul>
+                </nav>
+            </div>
+        </section>
+    </main>
+    <!-- Product Details Modal  -->
+
+
+    <div class="product-modal" id="productModal">
+        <!-- Overlay -->
+
+        <div class="modal-overlay"></div>
+
+        <!-- Modal Content -->
+
+        <div class="modal-content">
+
+            <!-- Close Button -->
+
+            <button class="modal-close" id="modalClose">
+                <i class="bi bi-x-lg"></i>
+            </button>
+
+            <div class="modal-wrapper">
+
+                <!-- Left Side-->
+
+                <div class="modal-left">
+
+                    <div class="modal-main-image">
+                        <img src="images/products/product-1.png" alt="" id="modalMainImage">
+                    </div>
+                </div>
+
+                <!--  Right Side  -->
+
+                <div class="modal-right">
+
+                    <!-- Category -->
+
+                    <span class="modal-category" id="modalCategory">
+
+                        Dress
+                    </span>
+
+                    <!-- Product Title -->
+
+                    <h2 class="modal-title" id="modalTitle">
+                        Satin Maxi Dress
+                    </h2>
+
+                    <!-- Rating -->
+
+                    <div class="modal-rating">
+
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+
+                        <span>(4.8)</span>
+                    </div>
+
+                    <!-- Price -->
+
+                    <h3 class="modal-price" id="modalPrice">
+
+                        $89
+                    </h3>
+
+                    <!-- Description -->
+
+                    <p class="modal-description" id="modalDescription">
+                        Crafted from premium fabric with a timeless silhouette,
+                        designed to deliver elegance, comfort and effortless luxury
+                        for every occasion.
+                    </p>
+
+                    <!-- Colors -->
+
+                    <div class="modal-option">
+                        <h5>Available Colors</h5>
+                        <div class="color-options">
+
+                            <button class="color active" data-color="black" title="Black">
+                            </button>
+                            <button class="color" data-color="ivory" title="Ivory">
+                            </button>
+                            <button class="color" data-color="beige" title="Beige">
+                            </button>
+                            <button class="color" data-color="nude" title="Nude">
+                            </button>
+                            <button class="color" data-color="taupe" title="Taupe">
+                            </button>
+                            <button class="color" data-color="mocha" title="Mocha">
+                            </button>
+                            <button class="color" data-color="olive" title="Olive">
+                            </button>
+                            <button class="color" data-color="sage" title="Sage Green">
+                            </button>
+                            <button class="color" data-color="burgundy" title="Burgundy">
+                            </button>
+                            <button class="color" data-color="blush" title="Blush Pink">
+                            </button>
+
+                        </div>
+                    </div>
+
+                    <!-- Sizes -->
+
+                    <div class="modal-option">
+                        <h5>Select Size</h5>
+                        <div class="size-options">
+
+                            <button>XS</button>
+                            <button>S</button>
+                            <button class="active">M</button>
+                            <button>L</button>
+                            <button>XL</button>
+                        </div>
+                    </div>
+
+                    <!-- Quantity -->
+
+                    <div class="quantity-box">
+
+                        <button class=" qty-btn qty-minus">
+                            <i class="bi bi-dash"></i>
+                        </button>
+
+                        <input type="text" value="1" readonly id="modalQuantity" id="modalQuantity" class="qty-input">
+
+                        <button class="qty-btn qty-plus">
+                            <i class="bi bi-plus"></i>
+                        </button>
+                    </div>
+
+                    <!-- Action Buttons -->
+
+                    <div class="modal-buttons">
+                        <button class="theme-btn add-cart-btn">
+                            <i class="bi bi-bag"></i>
+                            Add To Cart
+                        </button>
+                        <button class="buy-now-btn">
+                            Buy Now
+                        </button>
+
+                        <button class="wishlist-modal-btn">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Footer  -->
+
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row gy-5">
+
+                <!-- Column 1 -->
+                <div class="col-lg-4 col-md-6 col-sm-6">
+
+                    <img src="images/Velora-logo.png" class="footer-logo" alt="">
+
+                    <p class="footer-text">
+                        Timeless fashion crafted for women who embrace elegance,
+                        confidence and effortless style.
+                    </p>
+
+                    <div class="footer-social">
+
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-pinterest"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+
+                </div>
+
+                <!-- Column 2 -->
+
+                <div class="col-lg-2 col-md-6 col-sm-4">
+
+                    <h5>Shop</h5>
+
+                    <ul>
+
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Best Sellers</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Sale</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Column 3 -->
+
+                <div class="col-lg-2 col-md-6b col-sm-4">
+
+                    <h5>Company</h5>
+
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- Column 4 -->
+
+                <div class="col-lg-2 col-md-6 col-sm-4">
+
+                    <h5>Support</h5>
+
+                    <ul>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Column 5 -->
+
+                <div class="col-lg-2 col-md-12 col-sm-4">
+                    <h5>Payment</h5>
+                    <p class="mini-text">
+                        Secure Payment Methods
+                    </p>
+                    <div class="payment-methods">
+                        <img src="images/visa.png" alt="Visa">
+                        <img src="images/mastercard.png" alt="MasterCard">
+                        <img src="images/paypal.png" alt="PayPal">
+                        <img src="images/stripe.png" alt="Stripe">
+                    </div>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="footer-bottom">
+                <p>
+                    © 2026 Velora. All Rights Reserved.
+                </p>
+                <div>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS  -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <!-- Custom JS  -->
+    <script src="js/script.js"></script>
+    <script src="js/shop.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+
+</html>

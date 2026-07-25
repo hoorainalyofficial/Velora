@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Title  -->
+    <title>Velora | Luxury Women's Fashion</title>
+
+    <!-- Favicon  -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+
+    <!-- Bootstrap CSS  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar  -->
+    <header>
+        <nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+            <div class="container-fluid px-lg-5">
+
+                <!-- Logo  -->
+                <a class="navbar-brand logo" href="index.html">
+                    <img src="images/Velora-logo.png" alt="">
+                </a>
+
+                <!-- Mobile Toggle Button  -->
+                <button class=" navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu" aria-controls="navbarSupportedContent" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <i class="bi bi-list"></i>
+                </button>
+
+                <!-- Navbar Menu  -->
+                <div class="collapse navbar-collapse" id="navbarMenu">
+
+                    <button class="menu-close d-lg-none" id="closeMenu">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+
+
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="shop.html">Shop</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+
+                    <div class="nav-icons">
+                        <!-- Search Box -->
+
+                        <div class="search-box">
+                            <button class="search-toggle" id="searchBtn">
+                                <i class="bi bi-search"></i>
+                            </button>
+                            <div class="search-wrapper" id="searchWrapper">
+                                <input type="text" name="" id="searchInput" placeholder="Search Products">
+
+                                <button class="search-close" id="closeSearch">
+                                    <i class="bi bi-x-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Wishlist  -->
+                        <a href="wishlist.html">
+                            <i class="bi bi-heart"></i>
+                        </a>
+
+                        <!-- Cart -->
+                        <a href="cart.html">
+                            <i class="bi bi-bag"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section  -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="row align-items-center">
+
+                    <!-- Hero Content  -->
+                    <div class="col-lg-6">
+                        <div class="hero-content">
+                            <span class="hero-subtitle"> NEW COLLECTION 2026</span>
+                            <h1>Discover Your <span>Elegance</span></h1>
+                            <p>imeless fashion designed for confident women who love
+                                elegance, comfort and effortless style.</p>
+                            <a href="shop.html" class="hero-btn">
+                                Shop Collection
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Hero Image Slider -->
+                    <div class="col-lg-6">
+                        <div class="hero-image">
+
+                            <div id="heroSlider" class="carousel slide carousel-fade" data-bs-ride="carousel"
+                                data-bs-interval="3000">
+
+                                <div class="carousel-inner">
+
+                                    <div class="carousel-item active">
+                                        <img src="images/hero-1.png" class="d-block hero-1" alt="Hero 1">
+                                    </div>
+
+                                    <div class="carousel-item">
+                                        <img src="images/hero-2.png" class="d-block hero-2" alt="Hero 2">
+                                    </div>
+
+                                    <div class="carousel-item">
+                                        <img src="images/hero-3.png" class="d-block hero-2" alt="Hero 3">
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Featured Products  -->
+
+        <section class="featured-products py-5">
+            <div class="container">
+
+                <div class="section-title text-center mb-5">
+                    <span class="section-subtitle">OUR COLLECTION</span>
+                    <h2>Featured Products</h2>
+
+                    <p>
+                        Discover our handpicked collection crafted for timeless
+                        elegance and everyday confidence.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- Product 1 -->
+
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="product-card">
+                            <button class="wishlist-btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                            <div class="product-image">
+                                <img src="images/product-1.png" alt="">
+                            </div>
+                            <div class="product-content">
+                                <span class="brand-name">VELORA</span>
+                                <h5>Noir Elegance Blazer</h5>
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <span>(4.9)</span>
+                                </div>
+                                <div class="product-footer">
+                                    <h6>$120</h6>
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2  -->
+
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="product-card">
+                            <button class="wishlist-btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                            <div class="product-image">
+                                <img src="images/product-2.png" alt="">
+                            </div>
+                            <div class="product-content">
+                                <span class="brand-name">VELORA</span>
+                                <h5>Classic Silk Shirt</h5>
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <span>(4.8)</span>
+                                </div>
+                                <div class="product-footer">
+                                    <h6>$95</h6>
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="product-card">
+                            <button class="wishlist-btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                            <div class="product-image">
+                                <img src="images/product-3.png" alt="">
+                            </div>
+                            <div class="product-content">
+                                <span class="brand-name">VELORA</span>
+                                <h5>Elegant Pleated Skirt</h5>
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <span>(4.6)</span>
+                                </div>
+                                <div class="product-footer">
+                                    <h6>$89</h6>
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="product-card">
+                            <button class="wishlist-btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                            <div class="product-image">
+                                <img src="images/product-4.png" alt="">
+                            </div>
+                            <div class="product-content">
+                                <span class="brand-name">VELORA</span>
+                                <h5>Midnight Satin Dress</h5>
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <span>(5.0)</span>
+                                </div>
+                                <div class="product-footer">
+                                    <h6>$149</h6>
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="product-card">
+                            <button class="wishlist-btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                            <div class="product-image">
+                                <img src="images/product-5.png" alt="">
+                            </div>
+                            <div class="product-content">
+                                <span class="brand-name">VELORA</span>
+                                <h5>Luxe Long Coat</h5>
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <span>(4.8)</span>
+                                </div>
+                                <div class="product-footer">
+                                    <h6>$185</h6>
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="product-card">
+                            <button class="wishlist-btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                            <div class="product-image">
+                                <img src="images/product-6.png" alt="">
+                            </div>
+                            <div class="product-content">
+                                <span class="brand-name">VELORA</span>
+                                <h5>Signature Co-Ord Set</h5>
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <span>(4.9)</span>
+                                </div>
+                                <div class="product-footer">
+                                    <h6>$135</h6>
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="product-card">
+                            <button class="wishlist-btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                            <div class="product-image">
+                                <img src="images/product-7.png" alt="">
+                            </div>
+                            <div class="product-content">
+                                <span class="brand-name">VELORA</span>
+                                <h5>Grace Office Blouse</h5>
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <span>(4.8)</span>
+                                </div>
+                                <div class="product-footer">
+                                    <h6>$92</h6>
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="product-card">
+                            <button class="wishlist-btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                            <div class="product-image">
+                                <img src="images/product-8.png" alt="">
+                            </div>
+                            <div class="product-content">
+                                <span class="brand-name">VELORA</span>
+                                <h5>Elegant Maxi Dress</h5>
+                                <div class="product-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <span>(5.0)</span>
+                                </div>
+                                <div class="product-footer">
+                                    <h6>$165</h6>
+                                    <button class="cart-btn">
+                                        <i class="bi bi-bag"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Call to Action Section  -->
+
+        <section class="cta-section">
+            <div class="overlay"></div>
+            <div class="conatainer">
+                <div class="cta-content text-center">
+                    <span>LIMITED TIME OFFER</span>
+                    <h2>Up To 50% off New Collection</h2>
+                    <p>
+                        Elevate your wardrobe with timeless pieces crafted for modern elegance.
+                    </p>
+                    <a href="shop.html" class="hero-btn"> Exlpore Collection</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Arrivals Section  -->
+
+        <section class="new-arrivals py-5">
+
+            <div class="container">
+
+                <!-- Section Heading  -->
+
+                <div class="text-center mb-5">
+
+                    <span class="section-title">
+                        NEW ARRIVALS
+                    </span>
+                    <div class="section-subtitle">
+                        <h2>Fresh Styles For Every Wardrobe</h2>
+
+                        <p>
+                            Discover our newest collection crafted with timeless elegance,
+                            premium fabrics, and effortless sophistication.
+                        </p>
+
+                    </div>
+                </div>
+
+                <!-- Products  -->
+
+                <div class="row g-4">
+
+                    <!-- Product 1 -->
+
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+
+                        <div class="arrival-card">
+                            <span class="arrival-badge">NEW</span>
+                            <div class="arrival-image">
+                                <img src="images/arrival-1.png" alt="">
+                            </div>
+                            <div class="arrival-content">
+                                <span class="brand-name">VELORA</span>
+                                <h5>Satin Wrap Dress</h5>
+                                <div class="arrival-price">
+                                    <span class="new-price">$95</span>
+                                    <span class="old-price">$140</span>
+                                </div>
+                                <a href="shop.html" class="arrival-btn">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+
+                        <div class="arrival-card">
+                            <span class="arrival-badge">NEW</span>
+                            <div class="arrival-image">
+                                <img src="images/arrival-2.png" alt="">
+                            </div>
+                            <div class="arrival-content">
+                                <span class="brand-name">VELORA</span>
+                                <h5>Elegant Linen Set</h5>
+                                <div class="arrival-price">
+                                    <span class="new-price">$110</span>
+                                    <span class="old-price">$160</span>
+                                </div>
+                                <a href="shop.html" class="arrival-btn">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+
+                        <div class="arrival-card">
+                            <span class="arrival-badge">NEW</span>
+                            <div class="arrival-image">
+                                <img src="images/arrival-3.png" alt="">
+                            </div>
+                            <div class="arrival-content">
+                                <span class="brand-name">VELORA</span>
+                                <h5>Ivory Blazer Set</h5>
+                                <div class="arrival-price">
+                                    <span class="new-price">$130</span>
+                                    <span class="old-price">$185</span>
+                                </div>
+                                <a href="shop.html" class="arrival-btn">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+
+                        <div class="arrival-card">
+                            <span class="arrival-badge">NEW</span>
+                            <div class="arrival-image">
+                                <img src="images/arrival-4.png" alt="">
+                            </div>
+                            <div class="arrival-content">
+                                <span class="brand-name">VELORA</span>
+                                <h5>Classic White Shirt</h5>
+                                <div class="arrival-price">
+                                    <span class="new-price">$75</span>
+                                    <span class="old-price">$110</span>
+                                </div>
+                                <a href="shop.html" class="arrival-btn">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+
+                        <div class="arrival-card">
+                            <span class="arrival-badge">NEW</span>
+                            <div class="arrival-image">
+                                <img src="images/arrival-5.png" alt="">
+                            </div>
+                            <div class="arrival-content">
+                                <span class="brand-name">VELORA</span>
+                                <h5>High Waist Trousers</h5>
+                                <div class="arrival-price">
+                                    <span class="new-price">$90</span>
+                                    <span class="old-price">$135</span>
+                                </div>
+                                <a href="shop.html" class="arrival-btn">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+
+                        <div class="arrival-card">
+                            <span class="arrival-badge">NEW</span>
+                            <div class="arrival-image">
+                                <img src="images/arrival-6.png" alt="">
+                            </div>
+                            <div class="arrival-content">
+                                <span class="brand-name">VELORA</span>
+                                <h5>Black Evening Dress</h5>
+                                <div class="arrival-price">
+                                    <span class="new-price">$145</span>
+                                    <span class="old-price">$210</span>
+                                </div>
+                                <a href="shop.html" class="arrival-btn">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 7 -->
+
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+
+                        <div class="arrival-card">
+                            <span class="arrival-badge">NEW</span>
+                            <div class="arrival-image">
+                                <img src="images/arrival-7.png" alt="">
+                            </div>
+                            <div class="arrival-content">
+                                <span class="brand-name">VELORA</span>
+                                <h5>Pleated Midi Skirt</h5>
+                                <div class="arrival-price">
+                                    <span class="new-price">$88</span>
+                                    <span class="old-price">$125</span>
+                                </div>
+                                <a href="shop.html" class="arrival-btn">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 8 -->
+
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+
+                        <div class="arrival-card">
+                            <span class="arrival-badge">NEW</span>
+                            <div class="arrival-image">
+                                <img src="images/arrival-8.png" alt="">
+                            </div>
+                            <div class="arrival-content">
+                                <span class="brand-name">VELORA</span>
+                                <h5>Longline Trench Coat</h5>
+                                <div class="arrival-price">
+                                    <span class="new-price">$170</span>
+                                    <span class="old-price">$240</span>
+                                </div>
+                                <a href="shop.html" class="arrival-btn">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wardrobe Section  -->
+
+        <section class="wardrobe-section py-5">
+            <div class="container">
+                <!-- Heading  -->
+
+                <div class="text-center mb-5">
+                    <span class="section-title">SHOP BY STYLE</span>
+                    <div class="section-subtitle">
+                        <h2>Wardrobe Styles</h2>
+                        <p> Discover timeless looks designed for every moment,
+                            from everyday elegance to evening sophistication.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- Top Left  -->
+
+                    <div class="col-lg-6">
+                        <div class="style-card large-card">
+                            <img src="images/style-1.jpg" alt="">
+                            <div class="style-overlay">
+                                <h3>Office Collection</h3>
+                                <a href="" class="style-btn">Explore<i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Top Right  -->
+
+                    <div class="col-lg-6">
+                        <div class="style-card large-card">
+                            <img src="images/style-2.jpg" alt="">
+                            <div class="style-overlay">
+                                <h3>Evening Glam</h3>
+                                <a href="" class="style-btn">Explore<i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bottom  -->
+
+                    <div class="col-lg-4">
+                        <div class="style-card small-card">
+                            <img src="images/style-3.jpg" alt="">
+                            <div class="style-overlay">
+                                <h3>Casual Chic</h3>
+                                <a href="" class="style-btn">Explore<i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="style-card small-card">
+                            <img src="images/style-4.jpg" alt="">
+                            <div class="style-overlay">
+                                <h3>Minimal Luxury</h3>
+                                <a href="" class="style-btn">Explore<i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="style-card small-card">
+                            <img src="images/style-5.jpg" alt="">
+                            <div class="style-overlay">
+                                <h3>Party Wear</h3>
+                                <a href="" class="style-btn">Explore<i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Newsletter Section  -->
+
+        <section class="newsletter-section">
+            <div class="newsletter-overlay"></div>
+            <div class="container">
+                <div class="newsletter-box">
+                    <span class="newsletter-tag">
+                        JOIN OUR COMMUNITY
+                    </span>
+                    <h2> Stay In Style With Velora</h2>
+                    <p> Subscribe to receive exclusive offers, new arrivals,
+                        fashion inspiration and members-only discounts.</p>
+                    <form action="" class="newsletter-form">
+
+                        <input type="email" placeholder="Enter Your Email adress">
+
+                        <button type="submit"><i class="bi bi-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer  -->
+
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row gy-5">
+
+                <!-- Column 1 -->
+                <div class="col-lg-4 col-md-6 col-sm-6">
+                    <img src="images/Velora-logo.png" class="footer-logo" alt="">
+                    <p class="footer-text">
+                        Timeless fashion crafted for women who embrace elegance,
+                        confidence and effortless style.
+                    </p>
+                    <div class="footer-social">
+
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-pinterest"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-lg-2 col-md-6 col-sm-4">
+                    <h5>Shop</h5>
+                    <ul>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Best Sellers</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Sale</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-lg-2 col-md-6b col-sm-4">
+                    <h5>Company</h5>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4 -->
+
+                <div class="col-lg-2 col-md-6 col-sm-4">
+                    <h5>Support</h5>
+                    <ul>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 5 -->
+                <div class="col-lg-2 col-md-12 col-sm-4">
+                    <h5>Payment</h5>
+                    <p class="mini-text">
+                        Secure Payment Methods
+                    </p>
+                    <div class="payment-methods">
+                        <img src="images/visa.png" alt="Visa">
+                        <img src="images/mastercard.png" alt="MasterCard">
+                        <img src="images/paypal.png" alt="PayPal">
+                        <img src="images/stripe.png" alt="Stripe">
+                    </div>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="footer-bottom">
+                <p>
+                    © 2026 Velora. All Rights Reserved.
+                </p>
+                <div>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <!-- Custom JS  -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
